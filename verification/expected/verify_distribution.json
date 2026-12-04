@@ -1,0 +1,8 @@
+{
+  "all_checks_passed": true,
+  "erasure_boundary_cases": 4,
+  "erasure_parameter_cases": 51,
+  "erasure_probability_cells": 4080,
+  "fixed_pairing_probability_cells": 64,
+  "quantum_probability_cells": 1600
+}

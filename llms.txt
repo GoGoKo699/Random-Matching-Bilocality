@@ -1,0 +1,23 @@
+# Random Matching Bilocality
+
+> A finite-sample entanglement-swapping test based on private all-slot matching, with a matching-order bound on switching depth.
+
+## Read the experiment
+
+- [Project overview](README.md): headline claims, protocol, scope, and reproduction command.
+- [Science index](science/README.md): the dependencies among experiment, finite-sample test, switching resource, and erasure analysis.
+- [Model](science/model.md): setting and routing isolation, classical response types, synchronized spoof, Bell measurement, and Werner benchmark.
+
+## Find the results and proofs
+
+- [Finite samples](science/finite-sample.md): conditioning, setting martingales, and cut concentration. Classically correlated schedules are permitted. Endpoint devices can retain local memory.
+- [Switching depth](science/switching-depth.md): fixed pairs per layer, expander averaging, bounded differences, and the circuit reachability lower bound.
+- [Complete erasure](science/erasure.md): all-trial score, exact classical simulation at and below the visibility-success threshold, and the role of the erased parity bits.
+- [Attribution and comparison](references/RELATED_WORK.md): earlier bilocality, randomized routing, Bell-test memory, and delayed entanglement swapping.
+
+## Study and reproduce
+
+- [Source-to-project bridge](learning/README.md): a reading bridge from the network-nonlocality review to the project.
+- [Milestones](learning/MILESTONES.md): thirty pieces of understanding, with dependencies and mathematical references.
+- [Worked example](learning/WORKED_EXAMPLE.md): scoring and interpreting a concrete experiment.
+- [Verification](verification/README.md): exact finite checks and their limits. Run `python verification/run_all.py` from the repository root.

@@ -1,0 +1,23 @@
+# Related work
+
+## Bilocality and source dependence
+
+Branciard, Gisin and Pironio introduced the independent-source analysis of entanglement swapping. Branciard and coauthors derived the nonlinear witness used here, its quantum visibility threshold for ideal measurements, and the distinct three-output case where an ambiguous Bell outcome still supplies one parity. Their population bound applies to a product of hidden source variables. Here the private pairing replaces that product assumption by a statement about the response types that can meet within a finite block. [Branciard, Gisin and Pironio (2010)](https://doi.org/10.1103/PhysRevLett.104.170401) · [Branciard et al. (2012)](https://doi.org/10.1103/PhysRevA.85.032119)
+
+Sun and coauthors demonstrated nonbilocality with phase-randomized independent sources and space-time constraints. Šupić, Bancal and Brunner studied violations that survive a bounded dependence between hidden source variables. The model here permits arbitrary correlation across preloaded source records and imposes a private, reconfigurable pairing operation and communication isolation during the measurement block. [Sun et al. (2019)](https://arxiv.org/abs/1807.05375) · [Šupić, Bancal and Brunner (2020)](https://doi.org/10.1103/PhysRevLett.125.240403)
+
+## Randomized routing and finite records
+
+Plávala uses physically duplicated sources and independent local copy selectors in an input-free network. His route-conditioned linear program rules out correlated classical explanations by comparing different route-conditioned distributions and explicitly leaves finite statistics and memory effects open. The construction here instead pairs two streams at one central station and scores all slots with one nonlinear two-correlator statistic. Its statistical guarantee uses the endpoint setting draws and the realized pairing of response types. The depth theorem charges the switch layers that approximate a random pairing in this architecture. [Plávala (2026), Secs. 2–4 and Discussion](https://arxiv.org/html/2611.20866v1)
+
+Barrett and coauthors distinguished linear CHSH scores from conditional frequency estimates under memory. Agresti and coauthors incorporated finite-statistics and memory control into network fidelity estimation with a linear witness. The present proof needs concentration for the two setting tapes and for the match counts, since either nonstationary response alignment or setting noise can inflate the pooled nonlinear score. [Barrett et al. (2002)](https://doi.org/10.1103/PhysRevA.66.042111) · [Agresti et al. (2021)](https://doi.org/10.1103/PRXQuantum.2.020346)
+
+Ma and coauthors demonstrated measurements in the delayed-choice entanglement-swapping order. That experiment provides a precedent for measuring the endpoints before deciding how to measure central systems. The proposed test uses that order to prevent the endpoint records from depending on which of the buffered slots are paired. No loss or lifetime for a particular memory platform is assumed in the mathematical analysis. [Ma et al. (2012)](https://doi.org/10.1038/nphys2294)
+
+## Mathematical and optical ingredients
+
+The finite-block analysis uses conditional bounded-variable tails and Hoeffding's sampling-without-replacement comparison. The switch construction uses the spectral gap of a bounded-degree expander and the bounded differences inequality applied to its independently actuated switches. The proof derives the layered contraction and cut-to-witness bound explicitly. [Hoeffding (1963)](https://doi.org/10.1080/01621459.1963.10500830) · [Hoory, Linial and Wigderson (2006)](https://doi.org/10.1090/S0273-0979-06-01126-8) · [McDiarmid (1989)](https://www.cambridge.org/core/books/abs/surveys-in-combinatorics-1989/on-the-method-of-bounded-differences/AABA597B562BDA7D89C6077E302694FB)
+
+Passive linear optics with vacuum auxiliary modes limits the unambiguous discrimination of the four equiprobable polarization Bell states to one-half. Auxiliary photons can increase the success probability. The complete-erasure threshold in this repository treats both missed parities as zeros and also gives an exact classical model for the full flagged distribution below the threshold. Partial Bell measurements that report one parity on ambiguous events have different statistics. [Calsamiglia and Lütkenhaus (2001)](https://arxiv.org/abs/quant-ph/0007058) · [Grice (2011)](https://doi.org/10.1103/PhysRevA.84.042331)
+
+The [bibliography](bibliography.bib) records the cited scientific sources and the [learning route](../learning/README.md) identifies the sections of the network-nonlocality review that lead to the project.
