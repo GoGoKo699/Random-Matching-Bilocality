@@ -1,0 +1,13 @@
+{
+  "all_checks_passed": true,
+  "coordinate_switch_patterns": 4096,
+  "matching_cut_checks": 1920,
+  "single_switch_transposition_checks": 49152,
+  "support_obstruction_depths": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "support_obstruction_routes": 97
+}
