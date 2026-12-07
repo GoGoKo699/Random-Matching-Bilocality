@@ -2,7 +2,7 @@
 
 Bob can publish a menu of permutations before the experiment and privately draw one index after the endpoint records are sealed. A common schedule can know every route on the menu. How many choices protect the [two-correlator test](model.md) against that schedule?
 
-Fix an additive margin $`0<t\le 1/64`$ and a false-rejection level $`0<\delta\le 1/4`$. Reject the classical model on a single block when
+Fix an additive margin $`0\lt t\le 1/64`$ and a false-rejection level $`0<\delta\le 1/4`$. Reject the classical model on a single block when
 
 ```math
 S_t=\sqrt{(|I_0|-t)_+}+\sqrt{(|I_1|-t)_+}>1.
@@ -72,7 +72,7 @@ Conditional on the types and this route, each empirical correlator averages inde
 \eta_N=5e^{-Nt^2/(8B)}+4e^{-Nt^2/32}.
 ```
 
-Averaging over the private route, the false-rejection probability is at least $`(1-\eta_N)P_{\rm top}`$, where $`P_{\rm top}`$ is the total mass of the selected routes. The randomized preloaded record already belongs to the null, and some fixed record attains at least this average. Take $`N`$ large enough that $`\eta_N\le1/2`$. If $`K<k`$, all routes are selected and the test fails its confidence requirement. Otherwise $`P_{\rm top}\ge k/K`$ and soundness requires $`K\ge k/(2\delta)\ge1/(768\delta t^2)`$. For fixed $`t`$ the bound on the heaviest mass tends to $`\delta`$ as the block grows.
+Averaging over the private route, the false-rejection probability is at least $`(1-\eta_N)P_{\rm top}`$, where $`P_{\rm top}`$ is the total mass of the selected routes. The randomized preloaded record already belongs to the null, and some fixed record attains at least this average. Take $`N`$ large enough that $`\eta_N\le1/2`$. If $`K\lt k`$, all routes are selected and the test fails its confidence requirement. Otherwise $`P_{\rm top}\ge k/K`$ and soundness requires $`K\ge k/(2\delta)\ge1/(768\delta t^2)`$. For fixed $`t`$ the bound on the heaviest mass tends to $`\delta`$ as the block grows.
 
 ## Quantum signal at fixed tolerance
 
