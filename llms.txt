@@ -1,6 +1,6 @@
 # Random Matching Bilocality
 
-> A finite-sample entanglement-swapping test based on private all-slot matching, with a matching-order bound on switching depth.
+> A finite-sample entanglement-swapping test based on private all-slot matching, with sharp laws for switching depth and private route-menu size.
 
 ## Read the experiment
 
@@ -11,6 +11,7 @@
 ## Find the results and proofs
 
 - [Finite samples](science/finite-sample.md): conditioning, setting martingales, and cut concentration. Classically correlated schedules are permitted. Endpoint devices can retain local memory.
+- [Routing randomness](science/routing-randomness.md) gives the optimal support size for a public menu and a biased-menu converse at fixed correction and confidence.
 - [Switching depth](science/switching-depth.md): fixed pairs per layer, expander averaging, bounded differences, and the circuit reachability lower bound.
 - [Complete erasure](science/erasure.md): all-trial score, exact classical simulation at and below the visibility-success threshold, and the role of the erased parity bits.
 - [Attribution and comparison](references/RELATED_WORK.md): earlier bilocality, randomized routing, Bell-test memory, and delayed entanglement swapping.

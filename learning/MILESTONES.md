@@ -1,6 +1,6 @@
 # Project understanding map
 
-The first **10 milestones** build the apparatus, conventional witness and temporal model. The next **20 milestones** follow the synchronized classical construction, the finite-sample repair, and the erasure and switch-depth limits. The [reading bridge](README.md) maps these questions to the selected review. The linked science pages state the exact claims and proofs.
+The first **10 milestones** build the apparatus, conventional witness and temporal model. The next **20 milestones** follow the synchronized classical construction, the finite-sample repair, and the erasure, switch-depth and private-routing limits. The [reading bridge](README.md) maps these questions to the selected review. The linked science pages state the exact claims and proofs.
 
 | Milestones | What they establish |
 | --- | --- |
@@ -216,9 +216,9 @@ The first **10 milestones** build the apparatus, conventional witness and tempor
 
 **Prerequisites.** M09, M13, M16.
 
-**Conceptual connection.** The cut count is hypergeometric. Its mean is set by the two realized fractions even if the source tapes were arbitrarily correlated.
+**Conceptual connection.** The cut count under a uniform permutation is hypergeometric. Use its tail to select a public table in which each pair of type sets has few bad routes. Explain why a separate route can be bad for each cut.
 
-**Sources.** [Finite-sample proof](../science/finite-sample.md) and [worked example](WORKED_EXAMPLE.md).
+**Sources.** [Finite-sample proof](../science/finite-sample.md), [public-menu bound](../science/routing-randomness.md#one-menu-for-all-classical-response-tapes) and [worked example](WORKED_EXAMPLE.md).
 
 ### M18 A simultaneous corrected score
 
@@ -356,19 +356,19 @@ The first **10 milestones** build the apparatus, conventional witness and tempor
 
 **Central question.** Which assumptions would a deployment have to justify?
 
-**Understanding target.** Identify the endpoint isolation, stored systems, independent switch or permutation choices and all-trial measurement logs. Separate the standard bilocal witness and Bell measurement from the temporal proof.
+**Understanding target.** Identify the endpoint isolation, stored systems, independent switch or permutation choices and all-trial measurement logs. For a public route menu, account for the private index, endpoint settings, permutation storage and hardware. Use a majority of distinct preimages to explain why a high-probability group of routes can be spoofed.
 
 **Prerequisites.** M10, M18, M20, M28.
 
 **Conceptual connection.** The protocol exchanges a source-factorization assumption for a specified temporal, routing and communication interface.
 
-**Sources.** [Review §§V.2 and VI.3](https://arxiv.org/html/2104.10700v3#S5.SS2), [model](../science/model.md) and [switching depth](../science/switching-depth.md).
+**Sources.** [Review §§V.2 and VI.3](https://arxiv.org/html/2104.10700v3#S5.SS2), [model](../science/model.md), [private routing bits](../science/routing-randomness.md) and [switching depth](../science/switching-depth.md).
 
 ### M30 The complete operational statement
 
 **Central question.** What do the spoof, the test and the resource law establish together?
 
-**Understanding target.** Explain why fixed pairing can fail, how private matching bounds the enlarged classical model, when ideal and erased quantum implementations pass, and how much pairwise switching is required.
+**Understanding target.** Explain why fixed pairing can fail, how private matching bounds the enlarged classical model, when ideal and erased quantum implementations pass, and which resource laws apply to fixed switch layers and to a public menu of whole-block permutations.
 
 **Prerequisites.** M11, M18, M21, M28–M29.
 

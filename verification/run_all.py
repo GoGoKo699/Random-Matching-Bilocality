@@ -5,11 +5,12 @@ import json
 from pathlib import Path
 
 import verify_distribution
+import verify_routing_menu
 import verify_switching
 
 
 EXPECTED = Path(__file__).resolve().parent / "expected"
-CHECKS = (verify_distribution, verify_switching)
+CHECKS = (verify_distribution, verify_switching, verify_routing_menu)
 
 
 def main():
