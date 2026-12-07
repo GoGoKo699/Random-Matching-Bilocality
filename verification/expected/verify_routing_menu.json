@@ -1,0 +1,29 @@
+{
+  "actual_weighted_one_block_rejection_probability": "205/384",
+  "all_checks_passed": true,
+  "cuts_times_routes": 768,
+  "distinct_preimage_degree_and_edge_correlation": [
+    [
+      3,
+      "1/2"
+    ],
+    [
+      3,
+      "1/2"
+    ],
+    [
+      2,
+      "1/2"
+    ],
+    [
+      2,
+      "1/2"
+    ]
+  ],
+  "largest_bad_label_fraction_at_cut_tolerance_1_over_16": "1",
+  "rejecting_setting_tapes_out_of_256_per_route": [
+    144,
+    144,
+    100
+  ]
+}

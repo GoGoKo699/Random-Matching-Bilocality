@@ -45,3 +45,15 @@ This record would reject the stated classical null at the chosen level. A Werner
 ## What a single fixed layer can still align
 
 Take twelve slots and one layer of fixed two-input switches on adjacent pairs. Assign type zero to Alice's slots 1 and 3 and Charlie's slots 1 through 4. Every switch pattern sends both of Alice's type-zero slots to Charlie's type-zero slots. All eight of Charlie's remaining slots must be paired with Alice's type-one slots. The cut fractions are therefore $`1/6`$ and $`2/3`$ for every realization, giving a score built from the means of $`\sqrt{1/6}+\sqrt{2/3}=\sqrt{3/2}`$. The [reachability converse](../science/switching-depth.md#reachability-forces-logarithmic-depth) generalizes this construction to multiple prewired layers.
+
+## Choosing from a biased public menu
+
+Keep the same two type-zero slots and two type-one slots on each side. Give the center the three routes in this table. The margin is one sixteenth. The last column counts rejection of the *observed* corrected score after enumerating all 256 settings of the eight fair bits.
+
+| Route in slot order | Private probability | Expected moments | Rejecting setting tapes |
+| --- | ---: | --- | ---: |
+| (1,2,3,4) | 1/2 | (1/2, 1/2) | 144 |
+| (2,1,3,4) | 1/3 | (1/2, 1/2) | 144 |
+| (3,4,1,2) | 1/6 | (0, 0) | 100 |
+
+The first two routes preserve both type classes, even though they pair different physical slots. The one-block false-rejection probability for this schedule is 205/384. Repeating the four-slot pattern in disjoint groups while keeping one private route index for the whole block makes each observed moment approach its conditional mean. The rejection probability then tends to 5/6, the combined weight of the first two routes. The [menu converse](../science/routing-randomness.md#one-classical-schedule-against-the-heaviest-routes) constructs a schedule for any menu. [Exact setting enumeration](../verification/verify_routing_menu.py)

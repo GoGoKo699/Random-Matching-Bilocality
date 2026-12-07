@@ -16,6 +16,7 @@ Write $`I_0,I_1`$ for the two all-trial correlations. With uniform random matchi
 | Fixed aligned pairing | A shared classical schedule reproduces the ideal pooled distribution. |
 | Private uniform matching | Ideal swapping gives $`I_0=I_1=1/2`$ in the large-block limit. |
 | Werner links, independent complete central erasure | With link visibility product $`V`$ and central success probability $`p`$, the large-block threshold is $`pV>1/2`$. The full distribution at and below the threshold has an explicit classical model for these settings. |
+| Public menu of whole-block routes | At fixed margin $`t`$ and false-rejection level $`\delta`$, the optimal menu contains $`\Theta(1/(\delta t^2))`$ permutations for sufficiently large blocks. A private index chooses one. |
 | Fixed layers of pairwise switches | Depth $`\Theta(\log(1/\varepsilon))`$ is necessary and sufficient to bring the worst-case uncorrected classical score within $`\varepsilon`$ of one on sufficiently large blocks. |
 
 The switch construction uses a fixed bounded-degree graph, independent switch bits, and $`2N`$ central buffer qubits. The depth counts pairwise switch layers and the test consumes $`N`$ central measurements. The model permits any correlated classical source records fixed before the block. The finite-sample proof allows each endpoint to use its own earlier outcomes and settings. It requires the two endpoint setting streams and the routing choice to be fresh, and the records to remain isolated as specified in the [model](science/model.md).
@@ -26,6 +27,7 @@ The switch construction uses a fixed bounded-degree graph, independent switch bi
 | --- | --- |
 | How are the trials paired, and how does the aligned-pairing spoof work? | [Experiment, classical model and quantum benchmark](science/model.md) |
 | How does the score stay valid with local memory? | [Finite-sample bound](science/finite-sample.md) |
+| How many private bits choose a sufficiently unpredictable route? | [Optimal size of a public permutation menu](science/routing-randomness.md) |
 | How much switching is needed? | [Sharp switching-depth scaling](science/switching-depth.md) |
 | What can the test certify when the central measurement fails? | [Complete-erasure threshold](science/erasure.md) |
 | How does it relate to bilocality and earlier randomized routing? | [Related work](references/RELATED_WORK.md) |
