@@ -29,15 +29,7 @@ How much information about a uniform route must the devices share to imitate the
 1-h_2(\max\{1/2,pV\}),
 ```
 
-where ## If the route leaks
-
-How much information about a uniform route must the devices share to imitate the entire quantum record? The minimum asymptotic cost in bits per pair is
-
-```math
-1-h_2(\max\{1/2,pV\}),
-```
-
-where h_2`$ is binary entropy. Perfect swapping costs one bit per pair even though each wing's list alone can be independent of the route. The [proof and simulator](science/matching-information.md) include adaptive local histories and all erasure flags.
+where $`h_2`$ is binary entropy. Perfect swapping costs one bit per pair even though each wing's list alone can be independent of the route. The [proof and simulator](science/matching-information.md) include adaptive local histories and all erasure flags.
 
 ## Read and reproduce
 
