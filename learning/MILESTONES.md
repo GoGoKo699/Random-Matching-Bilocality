@@ -362,6 +362,8 @@ The first **10 milestones** build the apparatus, conventional witness and tempor
 
 **Conceptual connection.** The protocol exchanges a source-factorization assumption for a specified temporal, routing and communication interface.
 
+**Additional connection.** With a uniform route, separate dependence between the source records from their joint dependence on the route. Derive the half-bit example from the [bridge](README.md) and explain how each individual list can hide that bit.
+
 **Sources.** [Review §§V.2 and VI.3](https://arxiv.org/html/2104.10700v3#S5.SS2), [model](../science/model.md), [private routing bits](../science/routing-randomness.md) and [switching depth](../science/switching-depth.md).
 
 ### M30 The complete operational statement
@@ -372,6 +374,6 @@ The first **10 milestones** build the apparatus, conventional witness and tempor
 
 **Prerequisites.** M11, M18, M21, M28–M29.
 
-**Conceptual connection.** Each guarantee belongs to a particular record, null model, confidence level and physical routing model.
+**Conceptual connection.** Each guarantee belongs to a particular record, null model, confidence level and physical routing model. Use the [matching-information theorem](../science/matching-information.md) to explain why exact simulation costs one bit per pair in the ideal limit, why the cost vanishes at the erasure threshold, and which compression statement allows small error.
 
 **Sources.** [Model](../science/model.md), [finite-sample proof](../science/finite-sample.md), [erasure threshold](../science/erasure.md) and [switching depth](../science/switching-depth.md).

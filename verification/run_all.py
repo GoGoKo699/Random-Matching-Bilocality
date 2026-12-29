@@ -7,10 +7,11 @@ from pathlib import Path
 import verify_distribution
 import verify_routing_menu
 import verify_switching
+import verify_leakage
 
 
 EXPECTED = Path(__file__).resolve().parent / "expected"
-CHECKS = (verify_distribution, verify_switching, verify_routing_menu)
+CHECKS = (verify_distribution, verify_switching, verify_routing_menu, verify_leakage)
 
 
 def main():

@@ -21,6 +21,24 @@ Write $`I_0,I_1`$ for the two all-trial correlations. With uniform random matchi
 
 The switch construction uses a fixed bounded-degree graph, independent switch bits, and $`2N`$ central buffer qubits. The depth counts pairwise switch layers and the test consumes $`N`$ central measurements. The model permits any correlated classical source records fixed before the block. The finite-sample proof allows each endpoint to use its own earlier outcomes and settings. It requires the two endpoint setting streams and the routing choice to be fresh, and the records to remain isolated as specified in the [model](science/model.md).
 
+## If the route leaks
+
+How much information about a uniform route must the devices share to imitate the entire quantum record? The minimum asymptotic cost in bits per pair is
+
+```math
+1-h_2(\max\{1/2,pV\}),
+```
+
+where ## If the route leaks
+
+How much information about a uniform route must the devices share to imitate the entire quantum record? The minimum asymptotic cost in bits per pair is
+
+```math
+1-h_2(\max\{1/2,pV\}),
+```
+
+where h_2`$ is binary entropy. Perfect swapping costs one bit per pair even though each wing's list alone can be independent of the route. The [proof and simulator](science/matching-information.md) include adaptive local histories and all erasure flags.
+
 ## Read and reproduce
 
 | Question | Route |
