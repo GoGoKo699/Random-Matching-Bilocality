@@ -1,0 +1,7 @@
+{
+  "all_checks_passed": true,
+  "individual_bits": 0,
+  "probabilities": 2000,
+  "tables": 6936,
+  "two_slot_joint_leakage_bits": "1/2"
+}

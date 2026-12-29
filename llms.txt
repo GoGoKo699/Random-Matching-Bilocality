@@ -16,6 +16,8 @@
 - [Complete erasure](science/erasure.md): all-trial score, exact classical simulation at and below the visibility-success threshold, and the role of the erased parity bits.
 - [Attribution and comparison](references/RELATED_WORK.md): earlier bilocality, randomized routing, Bell-test memory, and delayed entanglement swapping.
 
+- [Route leakage](science/matching-information.md) prices the information needed to simulate the full conditional record with a uniform matching. Distinguish shared lists from private menu randomness.
+
 ## Study and reproduce
 
 - [Source-to-project bridge](learning/README.md): a reading bridge from the network-nonlocality review to the project.
